@@ -30,19 +30,5 @@ O sistema integra três níveis de utilizadores — **Administrador**, **Cliente
 
 ---
 
-## Estrutura do Projeto
-GreenLink/
-│
-├── main.py
-├── classes/
-│ ├── admin.py
-│ ├── cliente.py
-│ ├── fornecedor.py
-│ └── produto.py
-│
-├── data/
-│ ├── utilizadores.json
-│ ├── produtos.json
-│ └── pedidos.json
-│
-└── README.md
+
+
